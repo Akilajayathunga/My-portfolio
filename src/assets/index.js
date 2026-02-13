@@ -25,7 +25,7 @@ import azure from "./azure.png"; // ✅ correct
 import sql from "./sql.png"; // ✅ correct
 import onlineExam from "./onlineExam.png"; // ✅ correct
 import transportMgmt from "./transportMgmt.png"; // ✅ correct
-import linkedinIcon from "./linkedinicon.avif"; // relative path from the file you're editing
+import linkedinIcon from "./linkedinicon.png"; // relative path from the file you're editing
 import kandy from "./kandy.png"; // relative path from the file you're editing
 import Health from "./Health.png"; // relative path from the file you're editing
 import Face from "./Face.png"; // relative path from the file you're editing
